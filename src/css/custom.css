@@ -34,6 +34,7 @@
 
   --ifm-global-radius: 6px;
   --ifm-code-border-radius: 6px;
+  --ifm-pre-padding: 1.25rem;
   --ifm-code-font-size: 90%;
   --ifm-code-background: #f5f5f5;
 
@@ -133,6 +134,12 @@
   box-shadow: none;
   border: 1px solid var(--ifm-color-emphasis-200);
   border-radius: 6px;
+}
+
+/* 代码与代码块边缘留出适当空白，避免贴边 */
+.theme-code-block pre {
+  padding: 1.1rem 1.4rem;
+  line-height: 1.7;
 }
 
 code {
