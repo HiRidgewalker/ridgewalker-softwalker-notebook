@@ -4,5 +4,7 @@
   "assets": {
     "directory": "./build",
     "not_found_handling": "404-page"
-  }
+  },
+  // 非生产分支部署命令 `wrangler preview` 要求有此块（可为空），否则报错退出
+  "previews": {}
 }
