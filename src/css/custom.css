@@ -2,6 +2,7 @@
  * Vercel / Geist 风格主题
  * 规则：纯黑白灰 + Geist 字体 + 1px 细边框代替阴影 + 小圆角（6px）。
  * 语义色（提示框、代码语法高亮）保留，其余一律去彩色。
+ * 部署：Cloudflare Workers Builds（main 为生产，muse/dev 为预览）。
  */
 
 :root {
