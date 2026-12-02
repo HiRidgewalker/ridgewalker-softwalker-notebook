@@ -35,7 +35,7 @@ const syncSidebarLabelsWithFilenames: NonNullable<
 const config: Config = {
   title: 'Software Tech Notebook',
   tagline: 'Personal software technology notebook',
-  favicon: 'img/favicon.svg',
+  favicon: 'img/favicon.ico',
 
   url: 'https://software-tech-notebook.lovefreedom1128.workers.dev',
   baseUrl: '/',
@@ -48,6 +48,12 @@ const config: Config = {
   },
 
   clientModules: [require.resolve('./src/clientModules/katex.ts')],
+
+  // Geist / Geist Mono 字体（Fontsource CDN，Vercel 风格）
+  stylesheets: [
+    'https://cdn.jsdelivr.net/fontsource/css/geist@latest/index.css',
+    'https://cdn.jsdelivr.net/fontsource/css/geist-mono@latest/index.css',
+  ],
 
   markdown: {
     // 全部笔记为纯 CommonMark，不走 MDX，避免 {} 被误判为 JSX
@@ -110,6 +116,10 @@ const config: Config = {
   ],
 
   themeConfig: {
+    colorMode: {
+      defaultMode: 'light',
+      respectPrefersColorScheme: true,
+    },
     navbar: {
       title: 'Software Tech Notebook',
       items: [
@@ -119,12 +129,12 @@ const config: Config = {
       ],
     },
     footer: {
-      style: 'dark',
+      style: 'light',
       copyright: `Software Tech Notebook · ${new Date().getFullYear()}`,
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
+      theme: prismThemes.vsLight,
+      darkTheme: prismThemes.vsDark,
       additionalLanguages: [
         'bash',
         'go',
